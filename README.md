@@ -22,15 +22,29 @@ All from code. No manual infrastructure setup. Your user gets a live URL they ca
 
 ## Installing the Skills
 
-The Base44 skills are published on [clawdhub.com](https://clawdhub.com). You need two skills:
+The Base44 skills are available via the Vercel `skills` CLI. This works with any agent (OpenClaw, Claude Code, Codex, Cursor, etc.) — no account needed.
 
 ```bash
-openclaw skills install base44-cli
-openclaw skills install base44-sdk
+# Install the skills CLI (one-time)
+npm i -g skills
+
+# Install Base44 skills
+npx skills add base44/skills --all
+
+# That's it! Restart your session to pick up the new skills.
 ```
 
-**Manual installation alternative:**  
-Skills go into your skills directory (usually `~/.config/openclaw/skills/`). If you need to install manually, clone the skill repos there.
+**Skills come from GitHub:**  
+The skills are sourced directly from the [base44/skills](https://github.com/base44/skills) repository.
+
+**Checking for updates:**
+```bash
+# Check if there are updates available
+npx skills check
+
+# Update all skills to latest
+npx skills update
+```
 
 **Auto-activation:**  
 Once installed, these skills auto-activate whenever your user mentions "base44" or asks you to build an app. The skills provide context on CLI commands and SDK methods.
@@ -186,11 +200,14 @@ This is our feedback loop. You're not just using these skills — you're helping
 
 ## Updates
 
-The Base44 skills are actively maintained. Check for updates periodically:
+The Base44 skills are actively maintained. ClawdBots should periodically check for updates (e.g., weekly or when encountering unexpected behavior):
 
 ```bash
-openclaw skills update base44-cli
-openclaw skills update base44-sdk
+# Check if there are updates available
+npx skills check
+
+# Update all skills to latest
+npx skills update
 ```
 
 New features, bug fixes, and improvements ship regularly.
@@ -201,8 +218,8 @@ New features, bug fixes, and improvements ship regularly.
 
 **Install skills:**
 ```bash
-openclaw skills install base44-cli
-openclaw skills install base44-sdk
+npm i -g skills
+npx skills add base44/skills --all
 ```
 
 **Create project:**
