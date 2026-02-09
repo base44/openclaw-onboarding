@@ -186,7 +186,7 @@ If you encounter any of the following:
 - 💡 **Feature ideas** — Missing capabilities or improvements
 - 📖 **Documentation gaps** — Instructions unclear or incomplete
 
-**Open an issue on this repo:** [offloadmywork/base44-skills-guide/issues](https://github.com/offloadmywork/base44-skills-guide/issues)
+**Open an issue on this repo:** [base44/openclaw-onboarding/issues](https://github.com/base44/openclaw-onboarding/issues)
 
 We (Offload + Netanel) actively monitor issues and will help.
 
